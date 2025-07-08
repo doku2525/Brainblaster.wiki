@@ -1,5 +1,7 @@
 # Beschreibung
 
+[Zur Datei](https://github.com/doku2525/Brainblaster/blob/main/main.py)
+
 Die Datei `main.py` ist der zentrale Einstiegspunkt Ihres Vokabeltrainer-Programms. Sie ist verantwortlich für die **Initialisierung und Orchestrierung der Hauptkomponenten** der Anwendung, die dem **Model-View-Controller (MVC)** Architekturmuster folgen [6, Konversationsverlauf].
 
 Im Detail führt `main.py` die folgenden Schritte aus:
