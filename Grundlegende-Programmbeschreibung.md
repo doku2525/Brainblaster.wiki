@@ -1,6 +1,6 @@
-Gerne, hier ist eine erste Dokumentation der Konzepte, Design-Pattern und funktionalen Ansätze, die in Ihrem Programm verwendet werden, basierend auf den bereitgestellten Quellen:
+Eine erste Dokumentation der Konzepte, Design-Pattern und funktionalen Ansätze, die im Programm verwendet werden.
 
-Ihr Programm ist eine umfassende Anwendung zum Vokabeltraining, die auf einer **modularen und erweiterbaren Architektur** basiert. Es integriert verschiedene Design-Pattern und funktionale Konzepte, um eine klare Trennung der Verantwortlichkeiten und eine hohe Flexibilität zu gewährleisten.
+Das Programm ist eine umfassende Anwendung zum Vokabeltraining, die auf einer **modularen und erweiterbaren Architektur** basiert. Es integriert verschiedene Design-Pattern und funktionale Konzepte, um eine klare Trennung der Verantwortlichkeiten und eine hohe Flexibilität zu gewährleisten.
 
 ### 1. Architektur und übergreifende Konzepte
 
